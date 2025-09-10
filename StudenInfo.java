@@ -5,8 +5,8 @@ public class StudenInfo{
     String course;
 
     void displayInfo(){
-        System.out.println("name:"+name);
-        System.out.println("age:"+age);
+       
+        
         System.out.println("course:"+course);
 
 
